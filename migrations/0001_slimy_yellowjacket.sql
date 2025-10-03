@@ -1,0 +1,1 @@
+ALTER TABLE "users" ALTER COLUMN "preferences" SET DEFAULT '{"layout":"grid","pagination":"infinite","theme":"system","emailPreferences":{"dealAlerts":true,"newsletter":true,"priceDrops":true},"pinnedCategories":[]}'::jsonb;

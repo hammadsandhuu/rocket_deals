@@ -1,0 +1,41 @@
+name: Release Build
+
+on:
+  release:
+    types: [created]
+
+jobs:
+  build-and-push-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Set env
+        run: echo "RELEASE_VERSION=${GITHUB_REF#refs/*/}" >> $GITHUB_ENV
+
+      - name: Checkout Repository
+        uses: actions/checkout@v2
+
+      - name: Install doctl
+        uses: digitalocean/action-doctl@v2
+        with:
+          token: ${{ secrets.DIGITAL_OCEAN_GITHUB_ACTION_CD_TOKEN }}
+
+      - name: Build container image
+        run: docker build -t ${{ secrets.REGISTRY_NAME }}/rocket-deals:${{ github.event.release.tag_name }} .
+
+      - name: Log in to DigitalOcean Container Registry with short-lived credentials
+        run: doctl registry login --expiry-seconds 1200
+
+      - name: Push image to DigitalOcean Container Registry
+        run: docker push ${{ secrets.REGISTRY_NAME }}/rocket-deals:${{ github.event.release.tag_name }}
+
+      - name: Save DigitalOcean kubeconfig
+        run: |
+          doctl kubernetes cluster kubeconfig save --expiry-seconds 600 k8s-nyc1-rocket-deals-prod
+
+      - name: Deploy to prod environment
+        run: |
+          helm upgrade rocket-deals helm/rocket-deals \
+            -n rocket-deals \
+            -f helm/rocket-deals/environments/values.prod.yaml \
+            --set image.tag=$(echo $RELEASE_VERSION)

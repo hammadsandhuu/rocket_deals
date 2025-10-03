@@ -1,0 +1,274 @@
+[
+  {
+    "name": "Clothing & Accessories",
+    "slug": "clothingaccessories",
+    "description": "Deals on fashion, apparel, and accessories for all ages.",
+    "subCategories": [
+      "Babies & Kids Clothes & Accessories",
+      "Jewelry",
+      "Men's Clothing & Accessories",
+      "Shoes",
+      "Sunglasses",
+      "Watches",
+      "Women's Clothing & Accessories"
+    ]
+  },
+  {
+    "name": "Travel & Vacations",
+    "slug": "travelvacations",
+    "description": "Discounts on flights, hotels, and vacation packages.",
+    "subCategories": [
+      "Rentals",
+      "Cruises",
+      "Flights",
+      "Hotels",
+      "Theme Parks & Attractions",
+      "Tours & Travel Packages",
+      "Vacation Rentals"
+    ]
+  },
+  {
+    "name": "Tech & Electronics",
+    "slug": "techelectronics",
+    "description": "Deals on electronics, gadgets, and accessories.",
+    "subCategories": [
+      "Audio / Video",
+      "Cameras",
+      "GPS",
+      "Phones",
+      "Projectors",
+      "Smart Watches & Wearables",
+      "TV",
+      "Tech Accessories",
+      "Tablets & eReaders"
+    ]
+  },
+  {
+    "name": "Entertainment",
+    "slug": "entertainment",
+    "description": "Deals on movies, music, games, and live events.",
+    "subCategories": [
+      "Anime",
+      "Games, Board Games & Card Games",
+      "Movies",
+      "Music",
+      "Streaming Services",
+      "TV Series & TV Shows",
+      "Tickets & Admission"
+    ]
+  },
+  {
+    "name": "Grocery",
+    "slug": "grocery",
+    "description": "Deals on groceries, snacks, beverages, and household essentials.",
+    "subCategories": [
+      "Baking and Cooking",
+      "Breakfast Foods",
+      "Candy, Chocolate & Gum",
+      "Cleaning Supplies",
+      "Condiments",
+      "Dairy",
+      "Dessert",
+      "Drinks & Beverages",
+      "Health Food",
+      "Household Goods",
+      "Meal Prep & Food Containers",
+      "Meat, Fish, & Poultry",
+      "Pasta",
+      "Rice & Grains",
+      "Snacks, Nuts & Chips",
+      "Soups, Sauces, Packaged Meals & Canned Goods"
+    ]
+  },
+  {
+    "name": "Services",
+    "slug": "services",
+    "description": "Discounts on online services, memberships, and subscriptions.",
+    "subCategories": [
+      "Daily Deals & Flash Sales",
+      "Dating Services",
+      "Delivery Services",
+      "Financial Tools & Services",
+      "Memberships",
+      "Online Services",
+      "Phone Services",
+      "Printing Services",
+      "TV & Internet Providers",
+      "Tax Services",
+      "Web Hosting & Domains"
+    ]
+  },
+  {
+    "name": "Babies & Kids",
+    "slug": "babieskids",
+    "description": "Discounts on baby and children's products, including toys and clothing.",
+    "subCategories": ["Babies", "Kids"]
+  },
+  {
+    "name": "Computers",
+    "slug": "computers",
+    "description": "Discounts on desktops, laptops, accessories, and software.",
+    "subCategories": [
+      "Computer Accessories",
+      "Computer Networking",
+      "Computer Parts",
+      "Desktop Computers",
+      "Flash Storage",
+      "Internet & Websites",
+      "Laptops",
+      "Monitors",
+      "Printers",
+      "Servers & NAS",
+      "Software"
+    ]
+  },
+  {
+    "name": "Bags & Luggage",
+    "slug": "bagsluggage",
+    "description": "Deals on backpacks, suitcases, and travel bags.",
+    "subCategories": ["Backpacks", "Duffel Bags", "Laptop Bags", "Luggage"]
+  },
+  {
+    "name": "Books & Magazines",
+    "slug": "booksmagazines",
+    "description": "Discounts on books, magazines, and digital publications.",
+    "subCategories": ["Books", "Magazines", "Textbooks", "eBooks"]
+  },
+  {
+    "name": "Education",
+    "slug": "education",
+    "description": "Offers on student discounts, online courses, and learning materials.",
+    "subCategories": ["Student Discounts", "Courses"]
+  },
+  {
+    "name": "Finance",
+    "slug": "finance",
+    "description": "Promotions on credit cards, banking services, and financial tools.",
+    "subCategories": ["Credit Cards", "Financial Tools & Services"]
+  },
+  {
+    "name": "Flowers & Gifts",
+    "slug": "flowersgifts",
+    "description": "Discounts on flowers, gifts, and party supplies.",
+    "subCategories": [
+      "Costumes",
+      "Gift Baskets",
+      "Gift Cards",
+      "Greeting Cards & Invitations",
+      "Party Supplies",
+      "Personalized Gifts"
+    ]
+  },
+  {
+    "name": "Health & Beauty",
+    "slug": "healthbeauty",
+    "description": "Discounts on health, wellness, beauty, and hygiene products.",
+    "subCategories": [
+      "Contacts & Glasses",
+      "Face Masks & Gloves",
+      "Fitness & Wellness",
+      "Fragrances, Cologne & Perfume",
+      "Hygiene",
+      "Makeup",
+      "Massage & Spa",
+      "Medical Supplies",
+      "Medicine",
+      "Personal Care",
+      "Shaving Supplies",
+      "Hair Care",
+      "Skin Care",
+      "Supplements",
+      "Oral Care"
+    ]
+  },
+  {
+    "name": "Hobbies",
+    "slug": "hobbies",
+    "description": "Deals on arts, crafts, collectibles, and hobby items.",
+    "subCategories": ["Arts & Crafts", "Collectibles", "Drones"]
+  },
+  {
+    "name": "Home & Home Improvement",
+    "slug": "homehomeimprovement",
+    "description": "Discounts on home decor, furniture, and improvement tools.",
+    "subCategories": [
+      "Bed & Bath",
+      "Building & Remodeling Supplies",
+      "Furniture",
+      "Garage",
+      "Gardening & Outdoor",
+      "Home Automation",
+      "Home Decor",
+      "Home Security & Safety",
+      "Kitchenware & Cookware",
+      "Large Appliances",
+      "Lighting",
+      "Small Appliances",
+      "Storage & Cleaning",
+      "Tools"
+    ]
+  },
+  {
+    "name": "Office & School Supplies",
+    "slug": "officeschoolsupplies",
+    "description": "Deals on office furniture, stationery, and school supplies.",
+    "subCategories": ["Office Furniture", "Paper", "Pencils, Pens & Markers"]
+  },
+  {
+    "name": "Pets",
+    "slug": "pets",
+    "description": "Discounts on pet food, toys, and accessories.",
+    "subCategories": ["Pet Care & Supplies", "Pet Food", "Pet Toys"]
+  },
+  {
+    "name": "Restaurants",
+    "slug": "restaurants",
+    "description": "Deals on dining, takeout, and fast food.",
+    "subCategories": ["Delivery & Take Out", "Fast Food"]
+  },
+  {
+    "name": "Sporting Goods",
+    "slug": "sportinggoods",
+    "description": "Discounts on sports equipment, outdoor gear, and fitness products.",
+    "subCategories": [
+      "Bicycles & Bike Accessories",
+      "Fitness & Wellness",
+      "Golf",
+      "Gun Accessories",
+      "Guns & Ammo",
+      "Knives",
+      "Outdoors",
+      "Scooters",
+      "Ski & Snowboard",
+      "Sports Equipment",
+      "Surf & Skate",
+      "Water Bottles"
+    ]
+  },
+  {
+    "name": "Autos",
+    "slug": "autos",
+    "description": "Deals on automotive products, car parts, and accessories.",
+    "subCategories": [
+      "Auto Electronic Accessories",
+      "Auto Parts & Supplies",
+      "Automotive Tools",
+      "Gas",
+      "Motor Oil",
+      "Motorcycle Gear & Accessories",
+      "Wheels & Tires"
+    ]
+  },
+  {
+    "name": "Free",
+    "slug": "free",
+    "description": "Find freebies, giveaways, and free product samples.",
+    "subCategories": []
+  },
+  {
+    "name": "Other",
+    "slug": "other",
+    "description": "Miscellaneous deals that don't fit into other categories.",
+    "subCategories": []
+  }
+]

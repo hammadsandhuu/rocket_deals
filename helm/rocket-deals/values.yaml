@@ -1,0 +1,21 @@
+replicaCount: 1
+
+image:
+  repository: registry.digitalocean.com/rocket-deals/rocket-deals
+  pullPolicy: IfNotPresent
+  tag: 'latest'
+
+service:
+  type: ClusterIP
+  port: 8888
+
+env:
+  S3_ACCESS_ENDPOINT: 'https://nyc3.digitaloceanspaces.com'
+  LOG_LEVEL: 'info'
+
+# Secret information used by BitwardenSecret
+secrets:
+  organizationId: "1c8c31ac-db69-41d4-b3fc-b26b01705c89"
+
+app:
+  replicas: 3

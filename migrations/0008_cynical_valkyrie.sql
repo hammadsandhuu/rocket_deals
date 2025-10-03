@@ -1,0 +1,1 @@
+ALTER TABLE "stores" ALTER COLUMN "icon_url" DROP NOT NULL;

@@ -1,0 +1,260 @@
+/* Base theme variables (light) */
+:root {
+  --background: 0 0% 100%;
+  --foreground: 222.2 84% 4.9%;
+  --card: 0 0% 100%;
+  --card-foreground: 222.2 84% 4.9%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 222.2 84% 4.9%;
+  --primary: 222.2 47.4% 11.2%;
+  --primary-foreground: 210 40% 98%;
+  --secondary: 217 91% 60%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 210 40% 96.1%;
+  --muted-foreground: 215.4 16.3% 46.9%;
+  --accent: 217 91% 60%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 84.2% 60.2%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 214.3 31.8% 91.4%;
+  --input: 214.3 31.8% 91.4%;
+  --ring: 222.2 84% 4.9%;
+  --radius: 0.5rem;
+  --success: 142 76% 36%;
+  --warning: 35 92% 65%;
+  --error: 0 84% 60%;
+}
+
+/* Dark theme */
+.dark {
+  --background: 222.2 84% 4.9%;
+  --foreground: 210 40% 98%;
+  --card: 222.2 84% 4.9%;
+  --card-foreground: 210 40% 98%;
+  --popover: 222.2 84% 4.9%;
+  --popover-foreground: 210 40% 98%;
+  --primary: 217 91% 60%;
+  --primary-foreground: 222.2 47.4% 11.2%;
+  --secondary: 217.2 32.6% 17.5%;
+  --secondary-foreground: 210 40% 98%;
+  --muted: 217.2 32.6% 17.5%;
+  --muted-foreground: 215 20.2% 65.1%;
+  --accent: 217.2 32.6% 17.5%;
+  --accent-foreground: 210 40% 98%;
+  --destructive: 0 62.8% 30.6%;
+  --destructive-foreground: 210 40% 98%;
+  --border: 217.2 32.6% 17.5%;
+  --input: 217.2 32.6% 17.5%;
+  --ring: 212.7 26.8% 83.9%;
+  --success: 142 76% 36%;
+  --warning: 35 92% 65%;
+  --error: 0 84% 60%;
+}
+
+/* Latte theme - Updated to match official Catppuccin palette */
+.latte {
+  --background: 220 23% 95%; /* Base: #eff1f5 */
+  --foreground: 234 16% 35%; /* Text: #4c4f69 */
+  --card: 220 21% 89%; /* Crust: #dce0e8 */
+  --card-foreground: 234 16% 35%; /* Text: #4c4f69 */
+  --popover: 220 23% 95%; /* Base: #eff1f5 */
+  --popover-foreground: 234 16% 35%; /* Text: #4c4f69 */
+  --primary: 220 91% 54%; /* Blue: #1e66f5 */
+  --primary-foreground: 220 23% 95%; /* Base: #eff1f5 */
+  --secondary: 220 21% 89%; /* Crust: #dce0e8 */
+  --secondary-foreground: 234 16% 35%; /* Text: #4c4f69 */
+  --muted: 220 22% 92%; /* Mantle: #e6e9ef */
+  --muted-foreground: 233 10% 47%; /* Subtext 0: #6c6f85 */
+  --accent: 220 91% 54%; /* Blue: #1e66f5 */
+  --accent-foreground: 220 23% 95%; /* Base: #eff1f5 */
+  --destructive: 347 87% 44%; /* Red: #d20f39 */
+  --destructive-foreground: 220 23% 95%; /* Base: #eff1f5 */
+  --border: 220 21% 89%; /* Crust: #dce0e8 */
+  --input: 220 21% 89%; /* Crust: #dce0e8 */
+  --ring: 220 91% 54%; /* Blue: #1e66f5 */
+  --success: 109 58% 40%; /* Green: #40a02b */
+  --warning: 35 77% 49%; /* Yellow: #df8e1d */
+  --error: 347 87% 44%; /* Red: #d20f39 */
+}
+
+/* Frappe theme - Updated to match official Catppuccin palette */
+.frappe {
+  --background: 229 23% 18%; /* Base: #303446 */
+  --foreground: 227 70% 87%; /* Text: #c6d0f5 */
+  --card: 232 25% 24%; /* Surface 0: #414559 */
+  --card-foreground: 227 70% 87%; /* Text: #c6d0f5 */
+  --popover: 229 23% 18%; /* Base: #303446 */
+  --popover-foreground: 227 70% 87%; /* Text: #c6d0f5 */
+  --primary: 222 74% 74%; /* Blue: #8caaee */
+  --primary-foreground: 229 23% 18%; /* Base: #303446 */
+  --secondary: 232 25% 24%; /* Surface 0: #414559 */
+  --secondary-foreground: 227 70% 87%; /* Text: #c6d0f5 */
+  --muted: 232 25% 24%; /* Surface 0: #414559 */
+  --muted-foreground: 228 29% 73%; /* Subtext 0: #a5adce */
+  --accent: 222 74% 74%; /* Blue: #8caaee */
+  --accent-foreground: 229 23% 18%; /* Base: #303446 */
+  --destructive: 359 68% 71%; /* Red: #e78284 */
+  --destructive-foreground: 227 70% 87%; /* Text: #c6d0f5 */
+  --border: 232 25% 24%; /* Surface 0: #414559 */
+  --input: 232 25% 24%; /* Surface 0: #414559 */
+  --ring: 222 74% 74%; /* Blue: #8caaee */
+  --success: 96 44% 68%; /* Green: #a6d189 */
+  --warning: 40 62% 73%; /* Yellow: #e5c890 */
+  --error: 359 68% 71%; /* Red: #e78284 */
+}
+
+/* Macchiato theme - Updated to match official Catppuccin palette with improved contrast */
+.macchiato {
+  --background: 232 23% 18%; /* Base: #24273a */
+  --foreground: 227 68% 88%; /* Text: #cad3f5 */
+  --card: 230 19% 26%; /* Surface 0: #363a4f */
+  --card-foreground: 227 68% 88%; /* Text: #cad3f5 */
+  --popover: 232 23% 18%; /* Base: #24273a */
+  --popover-foreground: 227 68% 88%; /* Text: #cad3f5 */
+  --primary: 220 83% 75%; /* Blue: #8aadf4 */
+  --primary-foreground: 232 23% 18%; /* Base: #24273a */
+  --secondary: 231 16% 34%; /* Surface 1: #494d64 */
+  --secondary-foreground: 227 68% 88%; /* Text: #cad3f5 */
+  --muted: 230 19% 26%; /* Surface 0: #363a4f */
+  --muted-foreground: 227 68% 88%; /* Text: #cad3f5 */
+  --accent: 267 83% 80%; /* Mauve: #c6a0f6 */
+  --accent-foreground: 232 23% 18%; /* Base: #24273a */
+  --destructive: 351 74% 73%; /* Red: #ed8796 */
+  --destructive-foreground: 227 68% 88%; /* Text: #cad3f5 */
+  --border: 231 16% 34%; /* Surface 1: #494d64 */
+  --input: 231 16% 34%; /* Surface 1: #494d64 */
+  --ring: 220 83% 75%; /* Blue: #8aadf4 */
+  --success: 105 48% 72%; /* Green: #a6da95 */
+  --warning: 40 70% 78%; /* Yellow: #eed49f */
+  --error: 351 74% 73%; /* Red: #ed8796 */
+}
+
+/* Mocha theme - Updated to match official Catppuccin palette */
+.mocha {
+  --background: 240 21% 15%; /* Base: #1e1e2e */
+  --foreground: 226 64% 88%; /* Text: #cdd6f4 */
+  --card: 237 16% 23%; /* Surface 0: #313244 */
+  --card-foreground: 226 64% 88%; /* Text: #cdd6f4 */
+  --popover: 240 21% 15%; /* Base: #1e1e2e */
+  --popover-foreground: 226 64% 88%; /* Text: #cdd6f4 */
+  --primary: 217 92% 76%; /* Blue: #89b4fa */
+  --primary-foreground: 240 21% 15%; /* Base: #1e1e2e */
+  --secondary: 237 16% 23%; /* Surface 0: #313244 */
+  --secondary-foreground: 226 64% 88%; /* Text: #cdd6f4 */
+  --muted: 237 16% 23%; /* Surface 0: #313244 */
+  --muted-foreground: 228 24% 72%; /* Subtext 0: #a6adc8 */
+  --accent: 217 92% 76%; /* Blue: #89b4fa */
+  --accent-foreground: 240 21% 15%; /* Base: #1e1e2e */
+  --destructive: 343 81% 75%; /* Red: #f38ba8 */
+  --destructive-foreground: 226 64% 88%; /* Text: #cdd6f4 */
+  --border: 237 16% 23%; /* Surface 0: #313244 */
+  --input: 237 16% 23%; /* Surface 0: #313244 */
+  --ring: 217 92% 76%; /* Blue: #89b4fa */
+  --success: 115 54% 76%; /* Green: #a6e3a1 */
+  --warning: 41 86% 83%; /* Yellow: #f9e2af */
+  --error: 343 81% 75%; /* Red: #f38ba8 */
+}
+
+/* Rose Pine theme */
+.rose-pine {
+  --background: 249 22% 12%;
+  --foreground: 245 50% 91%;
+  --card: 247 23% 15%;
+  --card-foreground: 245 50% 91%;
+  --popover: 247 23% 15%;
+  --popover-foreground: 245 50% 91%;
+  --primary: 197 49% 38%;
+  --primary-foreground: 245 50% 91%;
+  --secondary: 248 25% 18%;
+  --secondary-foreground: 245 50% 91%;
+  --muted: 249 12% 47%;
+  --muted-foreground: 248 15% 61%;
+  --accent: 267 57% 78%;
+  --accent-foreground: 245 50% 91%;
+  --destructive: 343 76% 68%;
+  --destructive-foreground: 245 50% 91%;
+  --border: 248 25% 18%;
+  --input: 248 25% 18%;
+  --ring: 197 49% 38%;
+  --success: 189 43% 73%;
+  --warning: 35 88% 72%;
+  --error: 343 76% 68%;
+}
+
+/* Rose Pine Moon theme */
+.rose-pine-moon {
+  --background: 246 24% 17%;
+  --foreground: 245 50% 91%;
+  --card: 248 24% 20%;
+  --card-foreground: 245 50% 91%;
+  --popover: 248 24% 20%;
+  --popover-foreground: 245 50% 91%;
+  --primary: 197 48% 47%;
+  --primary-foreground: 245 50% 91%;
+  --secondary: 248 21% 26%;
+  --secondary-foreground: 245 50% 91%;
+  --muted: 249 12% 47%;
+  --muted-foreground: 248 15% 61%;
+  --accent: 267 57% 78%;
+  --accent-foreground: 245 50% 91%;
+  --destructive: 343 76% 68%;
+  --destructive-foreground: 245 50% 91%;
+  --border: 248 21% 26%;
+  --input: 248 21% 26%;
+  --ring: 197 48% 47%;
+  --success: 189 43% 73%;
+  --warning: 35 88% 72%;
+  --error: 343 76% 68%;
+}
+
+/* Rose Pine Dawn theme */
+.rose-pine-dawn {
+  --background: 32 57% 95%;
+  --foreground: 248 19% 40%;
+  --card: 35 100% 98%;
+  --card-foreground: 248 19% 40%;
+  --popover: 35 100% 98%;
+  --popover-foreground: 248 19% 40%;
+  --primary: 197 53% 34%;
+  --primary-foreground: 32 57% 95%;
+  --secondary: 33 43% 91%;
+  --secondary-foreground: 248 19% 40%;
+  --muted: 257 9% 61%;
+  --muted-foreground: 248 12% 52%;
+  --accent: 268 21% 57%;
+  --accent-foreground: 32 57% 95%;
+  --destructive: 343 35% 55%;
+  --destructive-foreground: 32 57% 95%;
+  --border: 33 43% 91%;
+  --input: 33 43% 91%;
+  --ring: 197 53% 34%;
+  --success: 189 30% 48%;
+  --warning: 35 81% 56%;
+  --error: 343 35% 55%;
+}
+
+/* Solarized Dark theme - Based on the official Solarized Dark palette */
+.solarized-dark {
+  --background: 200 100% 10%; /* Base03: #002b36 */
+  --foreground: 45 100% 97%; /* Base0: #fdf6e3 */
+  --card: 200 100% 12%; /* Base02: #073642 */
+  --card-foreground: 45 100% 97%; /* Base0: #fdf6e3 */
+  --popover: 200 100% 12%; /* Base02: #073642 */
+  --popover-foreground: 45 100% 97%; /* Base0: #fdf6e3 */
+  --primary: 175 100% 50%; /* Cyan: #2aa198 */
+  --primary-foreground: 200 100% 10%; /* Base03: #002b36 */
+  --secondary: 200 100% 15%; /* Base02: #073642 */
+  --secondary-foreground: 45 100% 97%; /* Base0: #fdf6e3 */
+  --muted: 200 100% 15%; /* Base02: #073642 */
+  --muted-foreground: 45 80% 80%; /* Base1: #93a1a1 */
+  --accent: 175 100% 50%; /* Cyan: #2aa198 */
+  --accent-foreground: 200 100% 10%; /* Base03: #002b36 */
+  --destructive: 0 100% 50%; /* Red: #dc322f */
+  --destructive-foreground: 45 100% 97%; /* Base0: #fdf6e3 */
+  --border: 200 100% 15%; /* Base02: #073642 */
+  --input: 200 100% 15%; /* Base02: #073642 */
+  --ring: 175 100% 50%; /* Cyan: #2aa198 */
+  --success: 120 100% 50%; /* Green: #859900 */
+  --warning: 45 100% 50%; /* Yellow: #b58900 */
+  --error: 0 100% 50%; /* Red: #dc322f */
+}

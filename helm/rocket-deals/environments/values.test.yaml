@@ -1,0 +1,42 @@
+env:
+  ENVIRONMENT: 'test'
+  LOG_LEVEL: 'debug'
+  BASE_URL: 'https://rocketdeals.ai'
+  S3_POST_IMAGES_BUCKET: 'rocket-deals-test-post-images'
+  KINDE_ISSUER_BASE_URL: 'https://rocketdeals-test.us.kinde.com'
+  KINDE_DOMAIN: 'https://rocketdeals-test.kinde.com'
+
+deployment:
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  replicas: 5
+
+ingress:
+  domain: 'rocketdeals.ai'
+  kinde_domain: 'https://rocketdeals-test.us.kinde.com'
+
+secrets:
+  map:
+    - bwSecretId: 756d037b-c67d-4b30-b6f1-b29e0062083b
+      secretKeyName: DATABASE_CRT
+    - bwSecretId: 1fc40ade-921b-489b-93a9-b29d00295d78
+      secretKeyName: DATABASE_URL
+    - bwSecretId: 016ec0bf-73a5-447b-bfe3-b2a100079eeb
+      secretKeyName: SESSION_SECRET
+    - bwSecretId: 8e000b30-69cb-4da8-b43d-b29d0022351b
+      secretKeyName: KINDE_AUTH_SECRET
+    - bwSecretId: cc2372d0-734d-4952-8e38-b29d00224c55
+      secretKeyName: KINDE_CLIENT_ID
+    - bwSecretId: 4ade35e7-f216-41e5-bb49-b29d00225ff0
+      secretKeyName: KINDE_MANAGEMENT_CLIENT_ID
+    - bwSecretId: 0e641080-e022-466f-ae82-b29d002268bb
+      secretKeyName: KINDE_MANAGEMENT_CLIENT_SECRET
+    - bwSecretId: 9e33ecc2-3a6b-404c-ba13-b29d00220d6d
+      secretKeyName: OPENAI_API_KEY
+    - bwSecretId: 8d0e09b9-0eaf-4cd4-a6c9-b29d0027e7d5
+      secretKeyName: S3_ACCESS_KEY_ID
+    - bwSecretId: b45e6ca4-214c-400e-a3a6-b29d0027fe36
+      secretKeyName: S3_SECRET_ACCESS_KEY

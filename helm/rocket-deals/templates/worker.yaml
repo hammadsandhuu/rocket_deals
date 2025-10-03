@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: {{ include "rocket-deals.fullname" . }}-worker
+  labels:
+    app: {{ include "rocket-deals.name" . }}-worker
+    chart: {{ include "rocket-deals.chart" . }}
+    release: {{ .Release.Name }}
+    heritage: {{ .Release.Service }}
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: {{ include "rocket-deals.name" . }}-worker
+      release: {{ .Release.Name }}
+  template:
+    metadata:
+      labels:
+        app: {{ include "rocket-deals.name" . }}-worker
+        release: {{ .Release.Name }}
+    spec:
+      containers:
+        - name: {{ include "rocket-deals.name" . }}-worker
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          command: ["npx", "tsx", "server/jobs/cron.ts"]
+          envFrom:
+            - configMapRef:
+                name: {{ include "rocket-deals.fullname" . }}-config
+            - secretRef:
+                name: {{ include "rocket-deals.fullname" . }}-secrets

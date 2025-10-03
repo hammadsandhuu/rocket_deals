@@ -1,0 +1,44 @@
+name: Publish
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build-and-push:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v2
+
+      - name: Install doctl
+        uses: digitalocean/action-doctl@v2
+        with:
+          token: ${{ secrets.DIGITAL_OCEAN_GITHUB_ACTION_CD_TOKEN }}
+
+      - name: Build container image
+        run: docker build -t ${{ secrets.REGISTRY_NAME }}/rocket-deals:$(echo $GITHUB_SHA | head -c7) --build-arg COMMIT_SHA=$(echo $GITHUB_SHA | head -c7) .
+
+      - name: Log in to DigitalOcean Container Registry with short-lived credentials
+        run: doctl registry login --expiry-seconds 1200
+
+      - name: Push image to DigitalOcean Container Registry
+        run: docker push ${{ secrets.REGISTRY_NAME }}/rocket-deals:$(echo $GITHUB_SHA | head -c7)
+
+      - name: Install Helm
+        uses: azure/setup-helm@v3
+        with:
+          version: 'latest'
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Save DigitalOcean kubeconfig
+        run: |
+          doctl kubernetes cluster kubeconfig save --expiry-seconds 600 k8s-nyc1-rocket-deals-test
+
+      - name: Deploy to test environment
+        run: |
+          helm upgrade rocket-deals helm/rocket-deals \
+            -n rocket-deals \
+            -f helm/rocket-deals/environments/values.test.yaml \
+            --set image.tag=$(echo $GITHUB_SHA | head -c7)
